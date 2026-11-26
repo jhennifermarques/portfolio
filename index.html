@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio acadêmico e pessoal de Jhennifer Marques, estudante de Engenharia de Software.">
+    <meta name="theme-color" content="#100d19">
+
+    <title>Jhennifer Marques | Portfólio</title>
+
+    <!-- fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/tema.js" defer></script>
+    <script src="js/projetos.js" defer></script>
+    <script src="js/principal.js" defer></script>
+</head>
+
+<body data-tema="escuro">
+
+    <div class="fundo-decorativo" aria-hidden="true">
+        <span class="brilho brilho-um"></span>
+        <span class="brilho brilho-dois"></span>
+        <span class="grade-fundo"></span>
+    </div>
+
+    <header class="cabecalho">
+        <nav class="navegacao" aria-label="Navegação principal">
+            <a href="#inicio" class="marca" aria-label="Ir para o início">JM</a>
+
+            <ul class="lista-navegacao">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#trajetoria">Trajetória</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <button type="button" id="alternarTema" class="botao-tema" aria-label="Alternar entre tema claro e escuro">
+                Usar tema claro
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="secao secao-inicio">
+            <div class="conteudo-inicio">
+                <p class="texto-destaque"><span class="ponto-destaque"></span> Olá, seja bem-vindo(a)!</p>
+
+                <h1>Eu sou <span>Jhennifer<br class="quebra-desktop"> Marques.</span></h1>
+
+                <h2>Estudante de Engenharia de Software</h2>
+
+                <p class="descricao-inicio">
+                    E esse é um espaço para apresentar minha trajetória, meus conhecimentos e projetos desenvolvidos durante minha jornada na tecnologia.
+                </p>
+
+                <div class="acoes-inicio">
+                    <a href="#projetos" class="botao-principal">Conheça meus projetos <span aria-hidden="true">↗</span></a>
+                    <a href="#sobre" class="link-secundario">Um pouco sobre mim <span aria-hidden="true">↓</span></a>
+                </div>
+
+                <div class="marcadores-inicio" aria-label="Áreas de interesse">
+                    <span>Desenvolvimento</span>
+                    <span>Análise</span>
+                    <span>Tecnologia</span>
+                </div>
+            </div>
+
+            <div class="visual-inicio" aria-hidden="true">
+                <div class="orbita orbita-externa"></div>
+                <div class="orbita orbita-interna"></div>
+                <div class="painel-codigo">
+                    <div class="painel-topo">
+                        <span></span><span></span><span></span>
+                        <small>meu-perfil.js</small>
+                    </div>
+                    <div class="codigo-linhas">
+                        <p><i>01</i> <b>const</b> <strong>desenvolvedora</strong> = {</p>
+                        <p><i>02</i> &nbsp; foco: <em>"aprender"</em>,</p>
+                        <p><i>03</i> &nbsp; curiosidade: <em>"sempre ativa"</em>,</p>
+                        <p><i>04</i> &nbsp; desafios: <em>"bem-vindos"</em></p>
+                        <p><i>05</i> };</p>
+                    </div>
+                    <div class="painel-rodape"><span class="cursor-piscando"></span> construindo ideias, linha por linha</div>
+                </div>
+                <span class="etiqueta-flutuante etiqueta-html">&lt;/&gt; HTML</span>
+                <span class="etiqueta-flutuante etiqueta-js">JS</span>
+                <span class="etiqueta-flutuante etiqueta-db">SQL</span>
+                <div class="anel-decorativo"></div>
+            </div>
+            <a class="indicador-rolagem" href="#sobre" aria-label="Rolar para a próxima seção"><span></span></a>
+        </section>
+
+        <section id="sobre" class="secao secao-sobre">
+            <div class="cabecalho-secao">
+                <p class="texto-destaque">Conheça um pouco mais</p>
+                <h2>Sobre mim</h2>
+            </div>
+
+            <div class="sobre-layout">
+                <div class="sobre-texto">
+                    <p>Sou estudante de Engenharia de Software e tenho interesse em desenvolvimento de sistemas, tecnologia e resolução de problemas.</p>
+                    <p>Minha trajetória na área começou durante o curso Técnico em Informática, no qual tive contato com diferentes linguagens de programação, desenvolvimento web e bancos de dados.</p>
+                    <p>Atualmente, continuo ampliando meus conhecimentos por meio da graduação e de projetos acadêmicos e pessoais.</p>
+                </div>
+
+                <aside class="sobre-destaques" aria-label="Áreas de interesse">
+                    <div class="destaque-sobre"><span class="icone-sobre">&lt;/&gt;</span><div><strong>Desenvolvimento</strong><small>Construção de soluções</small></div></div>
+                    <div class="destaque-sobre"><span class="icone-sobre">⌕</span><div><strong>Análise</strong><small>Investigação e avaliação</small></div></div>
+                    <div class="destaque-sobre"><span class="icone-sobre">▦</span><div><strong>Dados</strong><small>Estrutura e organização</small></div></div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="habilidades" class="secao secao-habilidades">
+            <div class="cabecalho-secao">
+                <p class="texto-destaque">Conhecimentos</p>
+                <h2>Habilidades técnicas</h2>
+                <p>Conhecimentos desenvolvidos em estudos, projetos acadêmicos e experiências práticas.</p>
+            </div>
+
+            <div class="lista-habilidades">
+                <article class="cartao-habilidade">
+                    <div class="topo-habilidade"><span class="icone-habilidade">&lt;/&gt;</span><span class="numero-habilidade">01</span></div>
+                    <h3>Desenvolvimento web</h3>
+                    <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li></ul>
+                    <p>Estruturação, estilização e interatividade de páginas e aplicações web.</p>
+                </article>
+
+                <article class="cartao-habilidade">
+                    <div class="topo-habilidade"><span class="icone-habilidade">⌘</span><span class="numero-habilidade">02</span></div>
+                    <h3>Programação</h3>
+                    <ul><li>Java</li><li>C</li><li>Python</li><li>POO</li></ul>
+                    <p>Lógica de programação, estruturas de controle e organização de código.</p>
+                </article>
+
+                <article class="cartao-habilidade">
+                    <div class="topo-habilidade"><span class="icone-habilidade">▤</span><span class="numero-habilidade">03</span></div>
+                    <h3>Banco de dados</h3>
+                    <ul><li>SQL</li><li>MySQL</li><li>Modelagem de dados</li></ul>
+                    <p>Modelagem relacional, consultas e manipulação de dados.</p>
+                </article>
+
+                <article class="cartao-habilidade">
+                    <div class="topo-habilidade"><span class="icone-habilidade">⌕</span><span class="numero-habilidade">04</span></div>
+                    <h3>Análise e acessibilidade</h3>
+                    <ul><li>Análise heurística</li><li>Avaliação de acessibilidade</li><li>WCAG 2.2</li><li>Usabilidade</li></ul>
+                    <p>Avaliação de interfaces, identificação de problemas e análise de critérios de acessibilidade.</p>
+                </article>
+
+                <article class="cartao-habilidade cartao-habilidade-largo">
+                    <div class="topo-habilidade"><span class="icone-habilidade">✳</span><span class="numero-habilidade">05</span></div>
+                    <h3>Conceitos e ferramentas</h3>
+                    <ul><li>Engenharia de Prompt</li><li>Prototipação com Figma</li><li>Programação orientada a objetos</li></ul>
+                    <p>Conceitos e recursos explorados em atividades acadêmicas e projetos.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="projetos" class="secao secao-projetos">
+            <div class="cabecalho-secao">
+                <p class="texto-destaque">O que já desenvolvi</p>
+                <h2>Meus projetos</h2>
+                <p>Alguns projetos acadêmicos e pessoais desenvolvidos durante minha trajetória.</p>
+            </div>
+
+            <div class="filtros-projetos" aria-label="Filtrar projetos">
+                <button type="button" class="filtro-projeto ativo" data-categoria="todos" aria-pressed="true">Todos <span>05</span></button>
+                <button type="button" class="filtro-projeto" data-categoria="web" aria-pressed="false">Desenvolvimento web</button>
+                <button type="button" class="filtro-projeto" data-categoria="software" aria-pressed="false">Sistemas</button>
+                <button type="button" class="filtro-projeto" data-categoria="dados" aria-pressed="false">Banco de dados</button>
+            </div>
+
+            <div id="listaProjetos" class="lista-projetos" aria-live="polite"></div>
+            <p class="nota-imagens">As capas ilustrativas representam visualmente os projetos; as imagens da Feirinha e do banco de dados de cinema são registros dos trabalhos.</p>
+        </section>
+
+        <section id="trajetoria" class="secao secao-trajetoria">
+            <div class="cabecalho-secao">
+                <p class="texto-destaque">Minha jornada</p>
+                <h2>Trajetória acadêmica</h2>
+                <p>Etapas de formação e experiências que contribuíram para meu desenvolvimento na tecnologia.</p>
+            </div>
+
+            <div class="lista-trajetoria">
+                <article class="item-trajetoria">
+                    <span class="marcador-trajetoria">01</span>
+                    <div><p class="etapa-trajetoria">Formação técnica</p><h3>Técnico em Informática</h3><p class="instituicao">Instituto Federal do Norte de Minas Gerais (IFNMG)</p><p>Formação técnica com contato com programação, desenvolvimento web, bancos de dados e fundamentos da informática.</p></div>
+                </article>
+
+                <article class="item-trajetoria">
+                    <span class="marcador-trajetoria">02</span>
+                    <div><p class="etapa-trajetoria">Graduação em andamento</p><h3>Engenharia de Software</h3><p class="instituicao">Centro Universitário UDF</p><p>Graduação em andamento, com aprofundamento nos fundamentos da engenharia e do desenvolvimento de software.</p></div>
+                </article>
+
+                <article class="item-trajetoria">
+                    <span class="marcador-trajetoria">03</span>
+                    <div><p class="etapa-trajetoria">Formação complementar</p><h3>Rocketseat Discover</h3><p class="instituicao">Rocketseat</p><p>Curso complementar com conteúdos de desenvolvimento web e introdução ao Figma.</p></div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contato" class="secao secao-contato">
+            <div class="cartao-contato">
+                <div>
+                    <p class="texto-destaque">Vamos nos conectar?</p>
+                    <h2>Contato</h2>
+                    <p>Conheça meus projetos, acompanhe minha jornada na tecnologia e vamos trocar experiências.</p>
+                </div>
+                <div class="links-contato">
+                    <a href="https://github.com/jhennifermarques" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    <a href="https://www.linkedin.com/in/jhennifer-marques-9969003b2" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>Desenvolvido por Jhennifer Marques.</p>
+        <p>&copy; <span id="anoAtual"></span></p>
+    </footer>
+
+</body>
+</html>
